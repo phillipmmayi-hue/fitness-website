@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Patek X Fitness Hub</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+
+body{
+    margin:0;
+    font-family: Arial, sans-serif;
+    background:#0a0a0a;
+    color:white;
+}
+
+/* HEADER */
+
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 8%;
+    background:rgba(0,0,0,0.8);
+    position:fixed;
+    width:100%;
+    z-index:1000;
+}
+
+nav a{
+    color:white;
+    margin-left:25px;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+/* HERO */
+
+.hero{
+    height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:0 20px;
+
+    background:
+    linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
+    url("gym1.jpg");
+
+    background-size:cover;
+    background-position:center;
+    animation:slider 20s infinite;
+}
+
+@keyframes slider{
+    0%{background-image:linear-gradient(rgba(0,0,0,0.7),rgba(0,0,0,0.7)),url("gym1.jpg");}
+    25%{background-image:linear-gradient(rgba(0,0,0,0.7),rgba(0,0,0,0.7)),url("gym2.jpg");}
+    50%{background-image:linear-gradient(rgba(0,0,0,0.7),rgba(0,0,0,0.7)),url("gym3.jpg");}
+    75%{background-image:linear-gradient(rgba(0,0,0,0.7),rgba(0,0,0,0.7)),url("gym4.png");}
+}
+
+/* BUTTONS */
+
+.cta-btn{
+    background:#e10600;
+    padding:15px 30px;
+    border-radius:30px;
+    color:white;
+    text-decoration:none;
+    margin-top:25px;
+    display:inline-block;
+    font-weight:bold;
+}
+
+.whatsapp-btn{
+    background:#25D366;
+    padding:15px 30px;
+    border-radius:30px;
+    color:white;
+    text-decoration:none;
+    margin-top:20px;
+    display:inline-block;
+}
+
+/* SECTIONS */
+
+.section{
+    padding:80px 8%;
+    text-align:center;
+}
+
+.services-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+    margin-top:40px;
+}
+
+.card{
+    background:#111;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 0 15px rgba(0,0,0,0.6);
+}
+
+/* PRICING */
+
+.price-card{
+    background:#111;
+    padding:40px;
+    border-radius:20px;
+    transition:0.3s;
+}
+
+.price-card:hover{
+    transform:translateY(-10px);
+}
+
+/* FOOTER */
+
+footer{
+    text-align:center;
+    padding:30px;
+    background:#111;
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+header{
+    flex-direction:column;
+}
+
+nav{
+    margin-top:10px;
+}
+
+.hero h1{
+    font-size:30px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h2>Patek X Fitness Hub</h2>
+
+<nav>
+<a href="#">Home</a>
+<a href="#services">Services</a>
+<a href="#pricing">Pricing</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<section class="hero">
+<h1>Luxury Personal Fitness Training</h1>
+<p>Weight Loss • Muscle Gain • Martial Arts • Nutrition Coaching</p>
+
+<a href="https://wa.me/254759630208" class="whatsapp-btn">
+Book Training Via WhatsApp
+</a>
+</section>
+
+<section class="section" id="services">
+<h2>Our Premium Services</h2>
+
+<div class="services-grid">
+
+<div class="card">
+<h3>Weight Loss & Toning</h3>
+<p>Burn fat and sculpt your body efficiently.</p>
+</div>
+
+<div class="card">
+<h3>Muscle Gain</h3>
+<p>Build strength and lean muscle mass.</p>
+</div>
+
+<div class="card">
+<h3>Martial Arts</h3>
+<p>Self defense and combat conditioning.</p>
+</div>
+
+<div class="card">
+<h3>Aerobics & Cardio</h3>
+<p>Improve endurance and heart health.</p>
+</div>
+
+<div class="card">
+<h3>Nutrition Plans</h3>
+<p>Personalized meal plans for your goals.</p>
+</div>
+
+<div class="card">
+<h3>Sports Conditioning</h3>
+<p>Performance training for athletes.</p>
+</div>
+
+</div>
+</section>
+
+<section class="section" id="pricing">
+<h2>Training Packages</h2>
+
+<div class="services-grid">
+
+<div class="price-card">
+<h3>Basic Plan</h3>
+<p>3 sessions per week</p>
+<h2>KES 600</h2>
+</div>
+
+<div class="price-card">
+<h3>Premium Plan</h3>
+<p>5 sessions per week + Nutrition</p>
+<h2>KES 1,200</h2>
+</div>
+
+<div class="price-card">
+<h3>Elite Plan</h3>
+<p>Monthly full transformation coaching</p>
+<h2>KES 2,500</h2>
+</div>
+
+</div>
+</section>
+
+<section class="section" id="contact">
+<h2>Contact & Booking</h2>
+
+<p>WhatsApp: 0759630208</p>
+
+<a href="https://wa.me/254759630208" class="whatsapp-btn">
+Start Training Now
+</a>
+
+</section>
+
+<footer>
+<p>© 2026 Patek X Fitness Hub | Nairobi</p>
+</footer>
+
+</body>
+</html>
